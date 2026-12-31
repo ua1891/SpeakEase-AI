@@ -1,0 +1,91 @@
+{
+  "next_word_demos": [
+    {
+      "input": "i would",
+      "top3": [
+        "like",
+        "love",
+        "appreciate"
+      ]
+    },
+    {
+      "input": "thank you",
+      "top3": [
+        "for",
+        "i",
+        "very"
+      ]
+    },
+    {
+      "input": "i do not",
+      "top3": [
+        "have",
+        "come",
+        "feel"
+      ]
+    },
+    {
+      "input": "can we",
+      "top3": [
+        "talk",
+        "get",
+        "start"
+      ]
+    },
+    {
+      "input": "please help",
+      "top3": [
+        "me",
+        "him",
+        "her"
+      ]
+    }
+  ],
+  "sentence_demos": [
+    {
+      "input": "cold water",
+      "task": "expand_keywords",
+      "top3": [
+        "Cold water please.",
+        "Cold water would be good, thank you.",
+        "Yeah, cold one."
+      ]
+    },
+    {
+      "input": "no coffee",
+      "task": "expand_keywords",
+      "top3": [
+        "Black coffee with no sugar please.",
+        "Owls can't even make coffee.",
+        "Seriously. Why can't they just bring me coffee?"
+      ]
+    },
+    {
+      "input": "need help",
+      "task": "expand_keywords",
+      "top3": [
+        "I need help.",
+        "Need help now!",
+        "Yes! Need help!"
+      ]
+    },
+    {
+      "input": "dog park ball",
+      "task": "expand_keywords",
+      "top3": [
+        "My teammate throws the ball at me.",
+        "To the park.",
+        "Yes, he likes to play ball."
+      ]
+    },
+    {
+      "input": "i want to",
+      "task": "complete_prefix",
+      "top3": [
+        "I want to go.",
+        "I want to move.",
+        "I want to talk."
+      ]
+    }
+  ]
+}
