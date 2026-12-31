@@ -1,0 +1,26 @@
+{
+  "aac_raw_train_rows": 68819,
+  "aac_raw_test_rows": 17205,
+  "aac_en_total_rows": 13820,
+  "aac_en_lang_counts": {
+    "en-GB": 2947,
+    "en-AU": 2032,
+    "en-NZ": 2003,
+    "en-ZA": 1961,
+    "en-CA": 1946,
+    "en-US": 1940,
+    "en": 991
+  },
+  "aac_en_unique_composite_convs": 2206,
+  "aac_en_raw_train_test_composite_overlap": 1653,
+  "aac_en_empty_fc": 0,
+  "aac_en_meta_desc_fc": 501,
+  "aac_en_non_meta_fc": 13319,
+  "aac_en_meta_desc_u": 126,
+  "commongen_raw_splits": {
+    "train": 67389,
+    "validation": 4018,
+    "test": 1497
+  },
+  "commongen_train_val_overlap": 993
+}
