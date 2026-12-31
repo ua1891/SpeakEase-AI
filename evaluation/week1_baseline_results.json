@@ -1,0 +1,25 @@
+{
+  "evaluated_on": "validation_split_only (test split untouched for Week 4)",
+  "next_word_baseline": {
+    "model": "trigram_backoff_ngram",
+    "split": "validation",
+    "num_examples": 10231,
+    "top1_accuracy_pct": 17.01,
+    "top3_accuracy_pct": 29.44,
+    "median_latency_ms": 0.0091,
+    "p95_latency_ms": 0.0269
+  },
+  "sentence_retrieval_baseline": {
+    "model": "keyword_overlap_retrieval",
+    "split": "validation",
+    "num_examples": 1500,
+    "mean_best_of_3_rouge_l": 0.3981,
+    "mean_best_of_3_rouge_l_keywords": 0.401,
+    "mean_best_of_3_rouge_l_prefix": 0.3776,
+    "mean_best_of_3_keyword_recall": 0.5781,
+    "negation_cases": 168,
+    "negation_preservation_pct": 100.0,
+    "median_latency_ms": 0.828,
+    "p95_latency_ms": 3.872
+  }
+}
