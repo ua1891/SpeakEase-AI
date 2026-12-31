@@ -1,0 +1,44 @@
+{
+  "aac": {
+    "raw_total_rows": 86024,
+    "english_rows": 13820,
+    "utterance_meta_cleared": 11,
+    "drops": {
+      "empty_target": 0,
+      "meta_description_target": 512,
+      "pii_or_url": 0,
+      "low_ascii_ratio": 2,
+      "word_count_out_of_range": 710,
+      "exact_normalized_duplicates": 591
+    },
+    "clean_rows": 12005,
+    "unique_groups": 2142,
+    "telegraphic_rows": 1190,
+    "negation_rows": 1076,
+    "quantity_rows": 1789,
+    "question_rows": 981,
+    "language_breakdown": {
+      "en-GB": 2440,
+      "en-NZ": 1813,
+      "en-ZA": 1775,
+      "en-AU": 1774,
+      "en-CA": 1708,
+      "en-US": 1681,
+      "en": 814
+    }
+  },
+  "commongen": {
+    "raw_labeled_rows": 71407,
+    "skipped_blank_test_rows": 1497,
+    "drops": {
+      "empty_or_few_concepts": 0,
+      "pii_or_url": 0,
+      "low_ascii_ratio": 0,
+      "word_count_out_of_range": 45,
+      "duplicates_and_extra_refs_per_concept_set": 41599
+    },
+    "clean_unique_concept_rows": 29763,
+    "negation_rows": 208,
+    "quantity_rows": 2957
+  }
+}
