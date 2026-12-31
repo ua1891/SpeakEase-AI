@@ -1,0 +1,79 @@
+{
+  "split_ratio": "70/15/15 (Proposal Table 4.1; grouped by conversation/concept_set + norm_target)",
+  "seed": 42,
+  "total_sentence_pairs": 9997,
+  "sentence_pairs": {
+    "train": {
+      "total": 6997,
+      "by_source": {
+        "aac_conversations": 5597,
+        "commongen": 1400
+      },
+      "by_task": {
+        "expand_keywords": 6150,
+        "complete_prefix": 847
+      },
+      "by_origin": {
+        "aac_extracted_kw": 4040,
+        "aac_telegraphic": 710,
+        "commongen_concepts": 1400,
+        "aac_prefix": 847
+      },
+      "target_has_negation": 750,
+      "input_has_negation": 675,
+      "has_quantity": 1352
+    },
+    "validation": {
+      "total": 1500,
+      "by_source": {
+        "aac_conversations": 1200,
+        "commongen": 300
+      },
+      "by_task": {
+        "expand_keywords": 1312,
+        "complete_prefix": 188
+      },
+      "by_origin": {
+        "aac_telegraphic": 147,
+        "commongen_concepts": 300,
+        "aac_prefix": 188,
+        "aac_extracted_kw": 865
+      },
+      "target_has_negation": 190,
+      "input_has_negation": 168,
+      "has_quantity": 318
+    },
+    "test": {
+      "total": 1500,
+      "by_source": {
+        "aac_conversations": 1200,
+        "commongen": 300
+      },
+      "by_task": {
+        "expand_keywords": 1311,
+        "complete_prefix": 189
+      },
+      "by_origin": {
+        "aac_extracted_kw": 854,
+        "commongen_concepts": 300,
+        "aac_telegraphic": 157,
+        "aac_prefix": 189
+      },
+      "target_has_negation": 149,
+      "input_has_negation": 131,
+      "has_quantity": 316
+    }
+  },
+  "next_word_pairs": {
+    "train": 46009,
+    "validation": 10231,
+    "test": 10348
+  },
+  "leakage_checks": {
+    "sentence_group_overlap": 0,
+    "sentence_norm_target_overlap": 0,
+    "next_word_group_overlap": 0,
+    "cross_task_aac_group_overlap": 0
+  },
+  "aac_negation_input_retention_pct": 90.3
+}
