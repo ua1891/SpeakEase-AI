@@ -1,0 +1,16 @@
+{
+  "mode": "smoke",
+  "device": "cpu",
+  "train_size": 64,
+  "val_size": 32,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.2331,
+      "val_loss": 3.5802,
+      "epoch_sec": 28.3
+    }
+  ],
+  "total_sec": 28.8,
+  "sec_per_train_example": 0.449
+}
