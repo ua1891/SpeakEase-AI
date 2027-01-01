@@ -1,0 +1,88 @@
+{
+  "config": {
+    "architecture": "Embedding -> LSTM -> Dropout -> Linear",
+    "vocab_size": 3717,
+    "min_freq": 2,
+    "max_vocab": 8000,
+    "max_len": 6,
+    "embedding_dim": 128,
+    "hidden_dim": 128,
+    "num_layers": 1,
+    "dropout": 0.2,
+    "batch_size": 64,
+    "epochs_run": 8,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "seed": 42,
+    "best_epoch": 6,
+    "best_val_loss": 4.9485,
+    "oov_val_pct": 3.89,
+    "total_train_sec": 180.5
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 6.3234,
+      "val_loss": 5.5786,
+      "val_top1_pct": 11.88,
+      "val_top3_pct": 19.77,
+      "epoch_sec": 28.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.4901,
+      "val_loss": 5.233,
+      "val_top1_pct": 13.95,
+      "val_top3_pct": 23.82,
+      "epoch_sec": 36.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.0423,
+      "val_loss": 5.0822,
+      "val_top1_pct": 14.99,
+      "val_top3_pct": 25.94,
+      "epoch_sec": 29.4
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.7121,
+      "val_loss": 5.0069,
+      "val_top1_pct": 16.09,
+      "val_top3_pct": 26.95,
+      "epoch_sec": 22.7
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.4323,
+      "val_loss": 4.9681,
+      "val_top1_pct": 16.76,
+      "val_top3_pct": 27.6,
+      "epoch_sec": 16.7
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.1922,
+      "val_loss": 4.9485,
+      "val_top1_pct": 17.14,
+      "val_top3_pct": 28.22,
+      "epoch_sec": 18.9
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.9743,
+      "val_loss": 4.9631,
+      "val_top1_pct": 17.21,
+      "val_top3_pct": 28.48,
+      "epoch_sec": 13.2
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.7676,
+      "val_loss": 4.9659,
+      "val_top1_pct": 16.85,
+      "val_top3_pct": 28.85,
+      "epoch_sec": 14.1
+    }
+  ]
+}
