@@ -1,0 +1,157 @@
+{
+  "model": "google-t5/t5-small",
+  "mode": "cpu",
+  "device": "cpu",
+  "train_examples": 400,
+  "val_examples_loss": 120,
+  "val_examples_generation": 30,
+  "epochs": 2,
+  "batch_size": 2,
+  "grad_accum": 2,
+  "learning_rate": 0.0003,
+  "best_epoch": 2,
+  "best_val_loss": 2.042,
+  "total_train_sec": 735.9,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.8988,
+      "val_loss": 2.097,
+      "epoch_sec": 364.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.1743,
+      "val_loss": 2.042,
+      "epoch_sec": 365.3
+    }
+  ],
+  "generation_metrics_val": {
+    "mean_best_of_3_rouge_l": 0.5448,
+    "mean_best_of_3_keyword_recall": 0.9289,
+    "negation_cases": 24,
+    "negation_preservation_pct": 100.0,
+    "median_latency_ms": 918.2,
+    "p95_latency_ms": 1434.2
+  },
+  "reviewed_10_predictions": [
+    {
+      "task": "complete_prefix",
+      "source": "aac_conversations",
+      "input": "complete sentence: Not funny. Need",
+      "reference": "Not funny. Need to discuss.",
+      "top3_predictions": [
+        "Not funny. Need some help.",
+        "Not funny. Need a full sentence.",
+        "Not funny. Need a complete sentence."
+      ],
+      "best_rouge_l": 0.6
+    },
+    {
+      "task": "expand_keywords",
+      "source": "commongen",
+      "input": "expand keywords: meadow stand giraffe",
+      "reference": "a giraffe stands tall in a grassy meadow",
+      "top3_predictions": [
+        "meadow stand giraffe.",
+        "giraffe standing in the meadows.",
+        "meadow stand giraffe"
+      ],
+      "best_rouge_l": 0.3077
+    },
+    {
+      "task": "complete_prefix",
+      "source": "aac_conversations",
+      "input": "complete sentence: No, just the water is fine.",
+      "reference": "No, just the water is fine. Thank you for your help.",
+      "top3_predictions": [
+        "No, just the water is fine.",
+        "Yes, just the water is fine.",
+        "No, just the water is fine. It's fine!"
+      ],
+      "best_rouge_l": 0.7059
+    },
+    {
+      "task": "expand_keywords",
+      "source": "aac_conversations",
+      "input": "expand keywords: dance i try i trip graceful no",
+      "reference": "When I try to dance, I usually trip. I'm not very graceful.",
+      "top3_predictions": [
+        "dance i try to trip gracefully.",
+        "dance i try to trip gracefully no."
+      ],
+      "best_rouge_l": 0.4444
+    },
+    {
+      "task": "complete_prefix",
+      "source": "aac_conversations",
+      "input": "complete sentence: It's just... I don't want",
+      "reference": "It's just... I don't want that person around me anymore.",
+      "top3_predictions": [
+        "It's just... I don't want to miss it.",
+        "It's just... I don't want to leave it.",
+        "It's just... I don't want to leave the house."
+      ],
+      "best_rouge_l": 0.5556
+    },
+    {
+      "task": "expand_keywords",
+      "source": "aac_conversations",
+      "input": "expand keywords: engagement low content not right",
+      "reference": "Engagement is low. The content is not right.",
+      "top3_predictions": [
+        "Engagement low content. Not right.",
+        "Engagement low content, not right."
+      ],
+      "best_rouge_l": 0.7692
+    },
+    {
+      "task": "complete_prefix",
+      "source": "aac_conversations",
+      "input": "complete sentence: I don't want",
+      "reference": "I don't want to breathe.",
+      "top3_predictions": [
+        "I don't want to leave the house.",
+        "I don't want to leave it.",
+        "I don't want to go to school."
+      ],
+      "best_rouge_l": 0.7273
+    },
+    {
+      "task": "complete_prefix",
+      "source": "aac_conversations",
+      "input": "complete sentence: No, afraid she might",
+      "reference": "No, afraid she might upset him more.",
+      "top3_predictions": [
+        "No, afraid she might try again.",
+        "No, afraid she might be able to do it.",
+        "No, afraid she might be able to do so."
+      ],
+      "best_rouge_l": 0.6154
+    },
+    {
+      "task": "complete_prefix",
+      "source": "aac_conversations",
+      "input": "complete sentence: I cannot",
+      "reference": "I cannot believe you let me eat that candy earlier today.",
+      "top3_predictions": [
+        "I can't wait to hear about it.",
+        "I can't wait to hear from you.",
+        "I can't wait to see if I have a problem."
+      ],
+      "best_rouge_l": 0.2222
+    },
+    {
+      "task": "complete_prefix",
+      "source": "aac_conversations",
+      "input": "complete sentence: I don't want",
+      "reference": "I don't want to be alone.",
+      "top3_predictions": [
+        "I don't want to leave the house.",
+        "I don't want to leave it.",
+        "I don't want to go to school."
+      ],
+      "best_rouge_l": 0.6667
+    }
+  ]
+}
