@@ -1,0 +1,21 @@
+trial,target_message,short_input,t5_best_suggestion,retrieval_best_suggestion,manual_actions,ai_accept_actions,ai_accept_savings_pct,t5_edit_chars,t5_exact_actions,t5_exact_savings_pct,retrieval_edit_chars,retrieval_exact_actions,retrieval_exact_savings_pct,t5_best_rouge_l,retrieval_best_rouge_l,t5_kw_recall,t5_latency_ms
+1,Please bring me a glass of cold water.,cold water,cold water.,"Yeah, cold one.",39,13,66.7,27,40,-2.6,28,41,-5.1,0.4,0.3636,1.0,242.1
+2,I would like to eat an apple.,want apple,I want an apple.,I want apple!,30,13,56.7,15,28,6.7,19,32,-6.7,0.5455,0.4,1.0,288.5
+3,Please open the window.,open window,open window to open.,industry for holidays with open plan living space,24,14,41.7,18,32,-33.3,37,51,-112.5,0.5,0.1667,1.0,395.2
+4,I do not want any coffee.,no coffee,No coffee.,Owls can't even make coffee.,26,12,53.8,16,28,-7.7,14,26,0.0,0.25,0.1818,1.0,376.6
+5,Please call my mother.,call mother,Call mother to call her.,mother with cub eating a caught salmon,23,14,39.1,18,32,-39.1,32,46,-100.0,0.4444,0.2,1.0,353.6
+6,I need two pillows.,need two pillows,I need two pillows.,Around two o'clock.,20,19,5.0,0,19,5.0,10,29,-45.0,1.0,0.4444,1.0,583.4
+7,I want to go home.,want home,I want to go home.,"Good, stayed home.",19,12,36.8,0,12,36.8,11,23,-21.1,1.0,0.4,1.0,354.0
+8,Please help me move to the chair.,help move chair,Help move the chair.,Fix the chair.,34,18,47.1,14,32,5.9,22,40,-17.6,0.7273,0.4,1.0,431.6
+9,I would like to listen to music.,listen music,Listen to music.,Maybe listen to music.,33,15,54.5,17,32,3.0,14,29,12.1,0.6,0.625,1.0,1392.0
+10,Could you turn off the light?,turn off light,Turn off the light.,Oliver talks out of turn.,30,17,43.3,12,29,3.3,23,40,-33.3,0.8,0.2222,1.0,745.8
+11,I need a little more time.,need more time,I need more time.,Need more time.,27,17,37.0,9,26,3.7,12,29,-7.4,0.8,0.6667,1.0,1049.3
+12,I am feeling tired.,feel tired,I feel tired.,I feel tired now.,20,13,35.0,6,19,5.0,10,23,-15.0,0.5714,0.5,1.0,379.4
+13,Please close the door.,close door,Close to the door.,Number on fridge door.,23,13,43.5,7,20,13.0,14,27,-17.4,0.75,0.2857,1.0,400.2
+14,I do not need help right now.,no help now,No help now.,"No, I need help.",30,14,53.3,18,32,-6.7,17,31,-3.3,0.4,0.5455,1.0,429.3
+15,Please bring my phone.,bring phone,Bring a phone.,"Yes, need phone.",23,14,39.1,10,24,-4.3,11,25,-8.7,0.5714,0.2857,1.0,534.7
+16,I would like to talk to my friend.,talk friend,Talk to a friend.,"Thank you, my friend.",35,14,60.0,19,33,5.7,20,34,2.9,0.5,0.3636,1.0,585.8
+17,Can we go outside?,go outside,Go outside.,Maybe go outside?,19,13,31.6,9,22,-15.8,4,17,10.5,0.6667,0.7273,1.0,567.3
+18,Please put the book on the table.,book table,book table.,Breakfast on table.,34,13,61.8,22,35,-2.9,20,33,2.9,0.4444,0.6,1.0,501.8
+19,I would like a warm blanket.,warm blanket,warm blanket.,"Yes, please. Warm blanket.",29,15,48.3,15,30,-3.4,14,29,0.0,0.5,0.4,1.0,313.1
+20,Please wait for me.,wait me,Wait for me.,"Please, I will wait here.",20,10,50.0,8,18,10.0,12,22,-10.0,0.8571,0.5,1.0,510.5
