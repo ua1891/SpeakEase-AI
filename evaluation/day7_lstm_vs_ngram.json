@@ -1,0 +1,24 @@
+{
+  "split": "validation (exact same 10,231 examples)",
+  "trigram_backoff_ngram": {
+    "model": "trigram_backoff_ngram",
+    "split": "validation",
+    "num_examples": 10231,
+    "top1_accuracy_pct": 17.01,
+    "top3_accuracy_pct": 29.44,
+    "median_latency_ms": 0.0091,
+    "p95_latency_ms": 0.0269
+  },
+  "pytorch_lstm": {
+    "model": "pytorch_lstm_128",
+    "best_epoch": 6,
+    "best_val_loss": 4.9485,
+    "num_examples": 10231,
+    "top1_accuracy_pct": 17.14,
+    "top3_accuracy_pct": 28.22,
+    "median_latency_ms": 0.94,
+    "p95_latency_ms": 1.664
+  },
+  "delta_top1_pp": 0.13,
+  "delta_top3_pp": -1.22
+}
