@@ -1,0 +1,137 @@
+{
+  "status": {
+    "lstm_loaded": true,
+    "t5_loaded": true,
+    "ngram_fallback_loaded": true,
+    "retrieval_fallback_loaded": true
+  },
+  "next_word": [
+    {
+      "input": "i would",
+      "suggestions": [
+        "like",
+        "love",
+        "appreciate"
+      ],
+      "model_used": "pytorch_lstm_128",
+      "latency_ms": 168.58
+    },
+    {
+      "input": "thank you",
+      "suggestions": [
+        "i",
+        "for",
+        "you"
+      ],
+      "model_used": "pytorch_lstm_128",
+      "latency_ms": 3.5
+    },
+    {
+      "input": "i do not",
+      "suggestions": [
+        "just",
+        "really",
+        "like"
+      ],
+      "model_used": "pytorch_lstm_128",
+      "latency_ms": 2.04
+    },
+    {
+      "input": "can we",
+      "suggestions": [
+        "talk",
+        "go",
+        "get"
+      ],
+      "model_used": "pytorch_lstm_128",
+      "latency_ms": 2.36
+    },
+    {
+      "input": "please help",
+      "suggestions": [
+        "me",
+        "him",
+        "her"
+      ],
+      "model_used": "pytorch_lstm_128",
+      "latency_ms": 2.09
+    },
+    {
+      "input": "",
+      "suggestions": [
+        "i",
+        "yes",
+        "please"
+      ],
+      "model_used": "default_empty_fallback",
+      "latency_ms": 0.02
+    }
+  ],
+  "sentence": [
+    {
+      "input": "cold water",
+      "task": "expand_keywords",
+      "suggestions": [
+        "cold water.",
+        "cold water, cold.",
+        "cold water in the cold"
+      ],
+      "model_used": "t5_small_aac",
+      "latency_ms": 686.85
+    },
+    {
+      "input": "no coffee",
+      "task": "expand_keywords",
+      "suggestions": [
+        "No coffee.",
+        "No coffee!",
+        "No coffee in the room."
+      ],
+      "model_used": "t5_small_aac",
+      "latency_ms": 789.39
+    },
+    {
+      "input": "need help now",
+      "task": "expand_keywords",
+      "suggestions": [
+        "I need help now.",
+        "Need help now.",
+        "I need help now!"
+      ],
+      "model_used": "t5_small_aac",
+      "latency_ms": 432.61
+    },
+    {
+      "input": "dog park ball",
+      "task": "expand_keywords",
+      "suggestions": [
+        "dog park ball.",
+        "dog park ball with a ball."
+      ],
+      "model_used": "t5_small_aac",
+      "latency_ms": 570.64
+    },
+    {
+      "input": "i want to",
+      "task": "complete_prefix",
+      "suggestions": [
+        "i want to be a part of my life.",
+        "i want to be a part of the community.",
+        "i want to make sure I have a good time."
+      ],
+      "model_used": "t5_small_aac",
+      "latency_ms": 802.25
+    },
+    {
+      "input": "   ",
+      "task": "expand_keywords",
+      "suggestions": [
+        "Yes, please.",
+        "No, thank you.",
+        "Please help me."
+      ],
+      "model_used": "fixed_quick_phrases_empty_fallback",
+      "latency_ms": 0.02
+    }
+  ]
+}
