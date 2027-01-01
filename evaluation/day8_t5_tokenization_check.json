@@ -1,0 +1,25 @@
+{
+  "tokenizer_source": "models/t5_pretrained (google-t5/t5-small SentencePiece)",
+  "vocab_size": 32100,
+  "pad_token_id": 0,
+  "eos_token_id": 1,
+  "sample_count": 64,
+  "input_ids_shape": [
+    64,
+    48
+  ],
+  "attention_mask_shape": [
+    64,
+    48
+  ],
+  "labels_shape": [
+    64,
+    48
+  ],
+  "ignored_pad_label_tokens": 2388,
+  "active_target_tokens": 684,
+  "max_observed_input_tokens": 14,
+  "example_input": "expand keywords: quick hurry up",
+  "example_target": "Quick. Hurry up.",
+  "example_decoded_roundtrip": "Quick. Hurry up."
+}
