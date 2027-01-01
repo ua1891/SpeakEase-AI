@@ -1,0 +1,114 @@
+{
+  "evaluated_at": "Week 4 Final (frozen configurations, no tuning on test set)",
+  "t5_checkpoint_info": {
+    "train_examples": 400,
+    "epochs": 2,
+    "best_val_loss": 2.042,
+    "mode": "cpu"
+  },
+  "next_word_test": {
+    "split": "test (untouched held-out)",
+    "num_examples": 10348,
+    "trigram_backoff_ngram": {
+      "top1_accuracy_pct": 17.2,
+      "top3_accuracy_pct": 28.73,
+      "median_latency_ms": 0.0107,
+      "p95_latency_ms": 0.0344
+    },
+    "pytorch_lstm_128": {
+      "top1_accuracy_pct": 17.45,
+      "top3_accuracy_pct": 28.48,
+      "median_latency_ms": 0.97,
+      "p95_latency_ms": 1.238
+    }
+  },
+  "sentence_test": {
+    "retrieval_full_test_1500": {
+      "num_examples": 1500,
+      "mean_best_of_3_rouge_l": 0.3977,
+      "mean_best_of_3_keyword_recall": 0.5768,
+      "negation_cases": 131,
+      "negation_preservation_pct": 100.0,
+      "median_latency_ms": 0.527,
+      "p95_latency_ms": 2.35
+    },
+    "frozen_50_matched": {
+      "num_examples": 50,
+      "negation_cases": 11,
+      "keyword_retrieval_baseline": {
+        "mean_best_of_3_rouge_l": 0.3419,
+        "mean_best_of_3_keyword_recall": 0.5726,
+        "negation_preservation_pct": 100.0,
+        "median_latency_ms": 0.995,
+        "p95_latency_ms": 3.54
+      },
+      "t5_small_aac": {
+        "mean_best_of_3_rouge_l": 0.5892,
+        "mean_best_of_3_keyword_recall": 0.9278,
+        "negation_preservation_pct": 100.0,
+        "median_latency_ms": 400.4,
+        "p95_latency_ms": 620.0
+      },
+      "by_category": {
+        "commongen_concepts": {
+          "count": 8,
+          "retrieval_rouge_l": 0.2504,
+          "t5_rouge_l": 0.3729,
+          "retrieval_kw_recall": 0.3333,
+          "t5_kw_recall": 0.8333
+        },
+        "general_aac": {
+          "count": 8,
+          "retrieval_rouge_l": 0.3433,
+          "t5_rouge_l": 0.6104,
+          "retrieval_kw_recall": 0.5012,
+          "t5_kw_recall": 0.8833
+        },
+        "negation": {
+          "count": 10,
+          "retrieval_rouge_l": 0.3822,
+          "t5_rouge_l": 0.6914,
+          "retrieval_kw_recall": 0.6433,
+          "t5_kw_recall": 0.98
+        },
+        "prefix_completion": {
+          "count": 8,
+          "retrieval_rouge_l": 0.3401,
+          "t5_rouge_l": 0.4695,
+          "retrieval_kw_recall": 0.9583,
+          "t5_kw_recall": 1.0
+        },
+        "quantity": {
+          "count": 8,
+          "retrieval_rouge_l": 0.3712,
+          "t5_rouge_l": 0.7202,
+          "retrieval_kw_recall": 0.4003,
+          "t5_kw_recall": 0.8571
+        },
+        "question": {
+          "count": 8,
+          "retrieval_rouge_l": 0.3543,
+          "t5_rouge_l": 0.6454,
+          "retrieval_kw_recall": 0.5813,
+          "t5_kw_recall": 1.0
+        }
+      }
+    }
+  },
+  "action_savings_20_trials": {
+    "note": "Deterministic scripted action-count simulation across the 20 trials from SpeakEase_AI_4_Week_Training_Plan.xlsx (Sheet 6). Not a clinical human-subject study.",
+    "num_trials": 20,
+    "mean_manual_actions": 26.9,
+    "mean_ai_accept_actions": 14.15,
+    "mean_ai_accept_savings_pct": 45.21,
+    "mean_t5_exact_actions": 27.15,
+    "mean_t5_exact_savings_pct": -0.88,
+    "mean_retrieval_exact_actions": 31.35,
+    "mean_retrieval_exact_savings_pct": -18.74,
+    "t5_positive_exact_savings_trials": 11,
+    "t5_mean_rouge_l": 0.6164,
+    "retrieval_mean_rouge_l": 0.4139,
+    "t5_mean_kw_recall": 1.0,
+    "t5_median_latency_ms": 430.5
+  }
+}
