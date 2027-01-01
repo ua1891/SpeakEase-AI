@@ -97,6 +97,37 @@ pytest -v
 
 ## Weekly Progress
 - [x] **Week 1:** Foundations, dataset audit/cleaning, 70/15/15 group-disjoint splits, baselines, frozen prompts, tests
-- [ ] **Week 2:** PyTorch LSTM next-word model + T5-Small fine-tuning + `predict.py` inference engine
-- [ ] **Week 3:** FastAPI inference API + React/Vite UI + 12–16 symbols + confirmed SpeechSynthesis
-- [ ] **Week 4:** Held-out evaluation, action-saving trials, automated QA, report & final demo
+- [x] **Week 2:** PyTorch LSTM trained & benchmarked vs n-gram, T5-Small fine-tuned locally (`models/t5_small_aac/`), Colab GPU full-data notebook ready, unified `src/predict.py` engine, tests
+- [x] **Week 3:** FastAPI inference API (`/health`, `/predict-word`, `/generate`), accessible React/Vite UI, 16 labelled symbols, offline quick phrases, confirmed-only `SpeechSynthesis`, `start_app.bat` launcher, API tests & checklist
+- [x] **Week 4:** Final untouched held-out test evaluation, 20 scripted action-saving trials, 300 DPI report diagrams, 21/21 automated QA tests, and complete Final Project Report (`docs/2025(S)-CS-83_ProjectReport.docx`)
+
+## Final Held-Out Test Results (Week 4 — Frozen Configs, No Tuning on Test)
+| Task | Model | Primary Metric | Latency (CPU median) |
+|---|---|---:|---:|
+| Next-word (`n=10,348`) | Trigram backoff N-gram | Top-1 **17.20%** / Top-3 **28.73%** | `0.011 ms` |
+| Next-word (`n=10,348`) | PyTorch LSTM-128 | Top-1 **17.45%** / Top-3 **28.48%** | `0.970 ms` |
+| Sentence (`n=50` frozen) | Keyword retrieval | ROUGE-L **0.3419** / KW recall **0.5726** | `0.995 ms` |
+| Sentence (`n=50` frozen) | T5-Small (`models/t5_small_aac/`) | ROUGE-L **0.5892** / KW recall **0.9278** | `400.4 ms` |
+| Action savings (`20` trials) | Accept suggestion as-is | **+45.21%** vs. manual (target ≥ 30%) | — |
+| Action savings (`20` trials) | Exact-wording edit (T5 / Retrieval) | **−0.88%** / **−18.74%** | — |
+
+## Final Report & Key Deliverables
+- **Final Report (`.docx`, template-exact):** [docs/2025(S)-CS-83_ProjectReport.docx](docs/2025(S)-CS-83_ProjectReport.docx) *(open in MS Word / Google Docs / LibreOffice → Export as PDF named `2025(S)-CS-83_ProjectReport.pdf`)*
+- **Evaluation artifacts:** [evaluation/week4_final_metrics.json](evaluation/week4_final_metrics.json), [evaluation/week4_frozen_50_comparison.csv](evaluation/week4_frozen_50_comparison.csv), [evaluation/week4_action_savings_20_trials.csv](evaluation/week4_action_savings_20_trials.csv)
+- **300 DPI report figures:** `evaluation/report_figures/`
+- **Automated QA suite:** `pytest -v` (**21 passed**)
+
+## Run & Test the App (Week 3)
+Double-click **`start_app.bat`** (or run `.\start_app.bat` in PowerShell) to start both servers and open `http://localhost:5173`. See [docs/week3_test_checklist.md](docs/week3_test_checklist.md) for the manual + keyboard-only walkthrough.
+
+## Week 2 Highlights
+- **PyTorch LSTM-128** (`models/lstm/best_lstm.pt`, epoch 6, `val_loss=4.9485`):
+  - Top-1 accuracy: **17.14%** vs. trigram **17.01%** (+0.13 pp)
+  - Top-3 accuracy: **28.22%** vs. trigram **29.44%** (−1.22 pp; epoch 8 reached `28.85%`)
+  - Median CPU latency: `0.94 ms` (vs. `0.0091 ms` trigram)
+- **T5-Small (`models/t5_small_aac/`, local CPU fine-tune: 400 stratified pairs, 2 epochs, `batch=2×2`, `lr=3e-4`):**
+  - Val loss: `2.0970 → 2.0420` (best epoch 2)
+  - Best-of-3 ROUGE-L (30 val prompts): **0.5448** (vs. retrieval baseline `0.3981` on full val)
+  - Best-of-3 keyword recall: **0.9289** | Negation preservation: **100.0%** (24 cases)
+  - Median CPU latency: `918.2 ms`
+  - Optional upgrade: run [04_colab_t5_full_training.ipynb](notebooks/04_colab_t5_full_training.ipynb) on a free Colab T4 GPU to train on all `6,997` pairs in ~3–5 minutes for even smoother phrasing.
